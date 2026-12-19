@@ -1,70 +1,37 @@
 <div align="center">
-
-<img src="./assets/hero.svg" alt="Hussein Zahran — AI student and Python developer" width="100%" />
-
+  <img src="./assets/hero.svg" alt="Hussein Zahran — Artificial Intelligence student and Python developer" width="100%" />
 </div>
-
-<br>
 
 <img src="./assets/h-about.svg" alt="About me" width="100%" />
 
-I'm **Hussein Zahran**, an Artificial Intelligence student at **Al-Zaytoonah University of Jordan** and a Python developer who turns complex ideas into useful software. My work spans machine learning, explainable AI, predictive modeling, desktop applications, APIs and data analytics, and I care about clean architecture and solutions that hold up beyond the notebook.
+I'm **Hussein Zahran**, an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**, expected to graduate in **2027**. My main interests are **AI Engineering, Machine Learning, Deep Learning, Neural Networks, Computer Vision and Robotics**.
 
-<img src="./assets/t-about.svg" alt="Interests: applied AI, Python development, data analytics, end-to-end delivery" width="100%" />
+I enjoy building practical AI applications, exploring how models work, and developing solutions from data preparation to an end-to-end prototype.
 
-> **Build with purpose. Keep it simple. Improve every day.**
-
-<br>
-
-<img src="./assets/h-stack.svg" alt="Tech stack" width="100%" />
-
-<img src="./assets/stack.svg" alt="Python, Java, JavaScript, HTML, CSS, FastAPI, Flask, PyQt6, SQLite, scikit-learn, PyTorch, TensorFlow, OpenCV, Pandas, NumPy, Power BI, Git, GitHub, VS Code, Postman" width="100%" />
-
-<sub>Some technologies shown are ones I'm actively exploring, not necessarily used in every featured project.</sub>
-
-<br>
+During my IT internship at Abu Khader Automotive, I worked on an automatic number plate recognition (ANPR) prototype and gained practical experience in reporting and business intelligence.
 
 <img src="./assets/h-projects.svg" alt="Featured projects" width="100%" />
 
-<table>
-<tr>
-<td width="50%">
-<a href="https://github.com/HusseinZahran-1?tab=repositories&q=medai"><img src="./assets/p-medai.svg" alt="MedAI — healthcare decision-support desktop app" width="100%" /></a>
-</td>
-<td width="50%">
-<a href="https://github.com/HusseinZahran-1?tab=repositories&q=car"><img src="./assets/p-car.svg" alt="Car Price Prediction — Random Forest, Flask API and web UI" width="100%" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://github.com/HusseinZahran-1?tab=repositories&q=superstore"><img src="./assets/p-superstore.svg" alt="Superstore Dashboard — Power BI analytics" width="100%" /></a>
-</td>
-<td width="50%">
-<a href="https://github.com/HusseinZahran-1?tab=repositories"><img src="./assets/p-more.svg" alt="More projects — browse all repositories" width="100%" /></a>
-</td>
-</tr>
-</table>
+| Project | Focus |
+| --- | --- |
+| [MedAI](https://github.com/HusseinZahran-1/MedAI-Intelligent-Healthcare-Assistant) | AI-powered healthcare decision-support desktop application (MVP) |
+| [MediFlow AI](https://github.com/HusseinZahran-1/mediflow-ai) | Applied AI in healthcare (MVP) |
+| [ANPR System](https://github.com/HusseinZahran-1/ANPR-System) | Computer vision, object detection and OCR prototype |
+| [Car Price Prediction](https://github.com/HusseinZahran-1/car_price_prediction) | Predictive modeling with Random Forest, Flask API and web interface (MVP) |
+| [Threat Detection System](https://github.com/HusseinZahran-1/Threat-Detection-System) | Experimental computer vision project |
 
-<br>
+<img src="./assets/h-stack.svg" alt="Tech stack" width="100%" />
+
+- **AI & ML:** Python, scikit-learn, TensorFlow, Keras, OpenCV
+- **Data & numerical computing:** NumPy, pandas
+- **Application development:** Flask, FastAPI, HTML, JavaScript, Git
+- **Additional experience:** Power BI, data cleaning and reporting
+- **Currently exploring:** advanced deep learning, neural networks and robotics
 
 <img src="./assets/h-goals.svg" alt="What I'm working toward" width="100%" />
 
-<img src="./assets/t-goals.svg" alt="Goals: AI foundations, backend engineering, full delivery, engineering quality" width="100%" />
+I'm looking for early-career opportunities in AI, Machine Learning, Deep Learning, Computer Vision and Robotics, with a focus on Saudi Arabia. Open to remote opportunities before graduation and on-site opportunities in Saudi Arabia after graduation.
 
-<br>
+### Connect
 
-<img src="./assets/h-connect.svg" alt="Let's connect" width="100%" />
-
-Interested in AI, practical software or data-driven products? I'm always open to exchanging ideas and learning from other developers.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/hussein-zahran-911481358/"><img src="./assets/b-linkedin.svg" alt="Connect on LinkedIn" width="380" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/HusseinZahran-1"><img src="./assets/b-github.svg" alt="See my code on GitHub" width="380" /></a>
-
-<br>
-
-<img src="./assets/footer.svg" alt="Build with purpose · Keep learning · Make it useful" width="100%" />
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/hussein-zahran-911481358/) · [All GitHub repositories](https://github.com/HusseinZahran-1?tab=repositories)
